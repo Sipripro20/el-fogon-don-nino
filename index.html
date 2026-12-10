@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ============================================================
+       SEO LOCAL  ·  Reemplazá [BARRIO] y [DIRECCION] por los datos reales
+       ============================================================ -->
+  <title>El Fogón de Don Nino · Parrilla en [BARRIO] · Asado, pastas caseras y take away</title>
+  <meta name="description" content="Parrilla familiar en [BARRIO] con 40 años de historia. Asado, vacío, milanesas, pastas caseras y el flan de la casa. Salón, take away y reservas por WhatsApp." />
+  <meta name="keywords" content="parrilla en [BARRIO], asado, vacío, milanesas, pastas caseras, provoleta, take away, reservas, El Fogón de Don Nino" />
+  <meta name="theme-color" content="#1a120d" />
+  <link rel="canonical" href="https://www.elfogondecionnino.com.ar/" />
+
+  <!-- Open Graph / redes -->
+  <meta property="og:type" content="restaurant" />
+  <meta property="og:locale" content="es_AR" />
+  <meta property="og:site_name" content="El Fogón de Don Nino" />
+  <meta property="og:title" content="El Fogón de Don Nino · 40 años haciendo fuego en el barrio" />
+  <meta property="og:description" content="Parrilla de barrio con 40 años. Asado, pastas caseras y el flan de la casa. Reservá por WhatsApp." />
+  <meta property="og:image" content="portada.jpg" />
+  <meta property="og:url" content="https://www.elfogondecionnino.com.ar/" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Tipografías: título estilo cartel de madera + sans legible -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Rubik:wght@400;500;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="portada.jpg" />
+
+  <!-- Datos estructurados schema.org · Restaurant (SEO local) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "El Fogón de Don Nino",
+    "image": "portada.jpg",
+    "servesCuisine": ["Parrilla", "Argentina", "Pastas caseras"],
+    "priceRange": "$$",
+    "telephone": "+54 11 4455-6677",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "[DIRECCION]",
+      "addressLocality": "[BARRIO]",
+      "addressCountry": "AR"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+        "opens": "[HORARIO_MEDIODIA]",
+        "closes": "[HORARIO_NOCHE]"
+      }
+    ],
+    "sameAs": ["https://www.instagram.com/[USUARIO_INSTAGRAM]/"],
+    "acceptsReservations": "True"
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="topbar">
+    <a href="#inicio" class="topbar__logo" aria-label="El Fogón de Don Nino, ir al inicio">
+      <span class="topbar__mark">El Fogón</span>
+      <span class="topbar__mark topbar__mark--light">de Don Nino</span>
+    </a>
+    <nav class="topbar__nav" aria-label="Navegación principal">
+      <a href="#carta">La carta</a>
+      <a href="#historia">Historia</a>
+      <a href="#llegar">Cómo llegar</a>
+    </nav>
+    <a class="btn btn--wa btn--sm" data-wa="reservar" href="https://wa.me/[WHATSAPP]?text=Hola!%20Quiero%20reservar%20una%20mesa%20en%20El%20Fog%C3%B3n%20de%20Don%20Nino.">Reservá</a>
+  </header>
+
+  <main id="inicio">
+
+    <!-- ===================== 1. HERO ===================== -->
+    <section class="hero" aria-label="Bienvenida">
+      <img class="hero__bg" src="portada.jpg" alt="Tabla de asado, chorizo, morcilla y provoleta al lado del fuego en El Fogón de Don Nino" fetchpriority="high" />
+      <div class="hero__scrim"></div>
+
+      <div class="hero__inner">
+        <p class="hero__kicker">Parrilla de barrio · 40 años</p>
+        <h1 class="hero__title">40 años haciendo fuego en el barrio</h1>
+
+        <div class="hero__cta">
+          <a class="btn btn--fire btn--lg" href="#carta">Ver la carta</a>
+          <a class="btn btn--wa btn--lg" data-wa="reservar" href="https://wa.me/[WHATSAPP]?text=Hola!%20Quiero%20reservar%20una%20mesa%20en%20El%20Fog%C3%B3n%20de%20Don%20Nino.">Reservá por WhatsApp</a>
+        </div>
+      </div>
+
+      <!-- Gancho visual de la carta: se ve apenas entrás, sin scrollear -->
+      <nav class="hero__rail" aria-label="Atajos a la carta">
+        <a href="#carta" class="rail__item">
+          <img src="portada.jpg" alt="" loading="lazy" />
+          <span>Parrilla</span>
+        </a>
+        <a href="#carta" class="rail__item">
+          <img src="milanesas.jpg" alt="" loading="lazy" />
+          <span>Milanesas</span>
+        </a>
+        <a href="#carta" class="rail__item">
+          <img src="pastas-caseras.jpg" alt="" loading="lazy" />
+          <span>Pastas</span>
+        </a>
+        <a href="#carta" class="rail__item">
+          <img src="flan-casero.jpg" alt="" loading="lazy" />
+          <span>El flan</span>
+        </a>
+      </nav>
+    </section>
+
+    <!-- ===================== 2. CARTA ===================== -->
+    <section id="carta" class="section section--carta">
+      <header class="section__head">
+        <p class="eyebrow">Nuestra carta</p>
+        <h2 class="section__title">Entrá con hambre</h2>
+      </header>
+
+      <!-- Parrilla -->
+      <article class="dish dish--wide">
+        <div class="dish__media">
+          <img src="portada.jpg" alt="Asado de tira, vacío, chorizo, morcilla y provoleta recién sacados de la parrilla" loading="lazy" />
+        </div>
+        <div class="dish__body">
+          <h3 class="dish__title">Del fuego: la parrilla</h3>
+          <ul class="menu">
+            <li><span class="menu__name">Asado de tira</span><span class="menu__price" data-precio="asado-tira"></span></li>
+            <li><span class="menu__name">Vacío</span><span class="menu__price" data-precio="vacio"></span></li>
+            <li><span class="menu__name">Chorizo criollo</span><span class="menu__price" data-precio="chorizo"></span></li>
+            <li><span class="menu__name">Morcilla</span><span class="menu__price" data-precio="morcilla"></span></li>
+            <li><span class="menu__name">Provoleta</span><span class="menu__price" data-precio="provoleta"></span></li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- Milanesas + Pastas -->
+      <div class="dishes-grid">
+        <article class="dish">
+          <div class="dish__media">
+            <img src="milanesas.jpg" alt="Milanesa de ternera con papas fritas y limón" loading="lazy" />
+          </div>
+          <div class="dish__body">
+            <h3 class="dish__title">Milanesas</h3>
+            <ul class="menu">
+              <li><span class="menu__name">Milanesa de ternera con guarnición</span><span class="menu__price" data-precio="milanesa-ternera"></span></li>
+              <li><span class="menu__name">Milanesa a la napolitana</span><span class="menu__price" data-precio="milanesa-napolitana"></span></li>
+            </ul>
+            <p class="dish__note">Todas con papas fritas o ensalada. Para compartir, ¡doble!</p>
+          </div>
+        </article>
+
+        <article class="dish">
+          <div class="dish__media">
+            <img src="pastas-caseras.jpg" alt="Ravioles caseros con salsa de tuco y estofado" loading="lazy" />
+          </div>
+          <div class="dish__body">
+            <h3 class="dish__title">Pastas caseras</h3>
+            <ul class="menu">
+              <li><span class="menu__name">Ravioles caseros</span><span class="menu__price" data-precio="ravioles"></span></li>
+              <li><span class="menu__name">Ñoquis</span><span class="menu__price" data-precio="noquis"></span></li>
+              <li><span class="menu__name">Sorrentinos</span><span class="menu__price" data-precio="sorrentinos"></span></li>
+              <li><span class="menu__name">Tallarines al huevo</span><span class="menu__price" data-precio="tallarines"></span></li>
+            </ul>
+          </div>
+        </article>
+      </div>
+
+      <!-- Ensaladas -->
+      <article class="dish dish--wide">
+        <div class="dish__media">
+          <img src="ensaladas.jpg" alt="Ensalada mixta con tomate, lechuga, huevo y aceitunas" loading="lazy" />
+        </div>
+        <div class="dish__body">
+          <h3 class="dish__title">Ensaladas</h3>
+          <ul class="menu">
+            <li><span class="menu__name">Ensalada mixta</span><span class="menu__price" data-precio="ensalada-mixta"></span></li>
+            <li><span class="menu__name">Ensalada de la casa</span><span class="menu__price" data-precio="ensalada-casa"></span></li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- El flan: destacado -->
+      <article class="flan">
+        <div class="flan__media">
+          <img src="flan-casero.jpg" alt="Flan casero con caramelo y crema" loading="lazy" />
+        </div>
+        <div class="flan__body">
+          <p class="flan__tag">El orgullo de la casa</p>
+          <h3 class="flan__title">El flan de Don Nino</h3>
+          <p class="flan__text">Casero, con caramelo hecho a fuego lento y bien servido. Muchos vienen solo por este flan. Si sos de los que no pueden dejar el postre, este es el tuyo.</p>
+          <ul class="menu menu--solo">
+            <li><span class="menu__name">Flan casero</span><span class="menu__price" data-precio="flan"></span></li>
+            <li><span class="menu__name">Panqueques con dulce de leche</span><span class="menu__price" data-precio="panqueques"></span></li>
+            <li><span class="menu__name">Queso y dulce</span><span class="menu__price" data-precio="queso-dulce"></span></li>
+          </ul>
+        </div>
+      </article>
+
+      <p class="carta__pie">¿No encontrás algo? <a data-wa="consulta" href="https://wa.me/[WHATSAPP]?text=Hola!%20Quiero%20consultar%20por%20la%20carta%20de%20El%20Fog%C3%B3n%20de%20Don%20Nino.">Preguntá por WhatsApp</a>.</p>
+    </section>
+
+    <!-- ===================== 3. PEDÍ / RESERVÁ ===================== -->
+    <section id="pedir" class="section section--pedir">
+      <header class="section__head">
+        <p class="eyebrow">Pedí y reservá</p>
+        <h2 class="section__title">¿Comés acá, lo llevás o te lo llevamos?</h2>
+      </header>
+
+      <div class="callout" role="note">
+        <span class="callout__icon" aria-hidden="true">🔥</span>
+        <p><strong>Los fines de semana el salón se llena.</strong><br />Reservá con tiempo y no te quedás afuera.</p>
+      </div>
+
+      <div class="actions">
+        <a class="btn btn--wa btn--lg" data-wa="pedido" href="https://wa.me/[WHATSAPP]?text=Hola!%20Quiero%20hacer%20un%20pedido%20en%20El%20Fog%C3%B3n%20de%20Don%20Nino.">
+          <span class="btn__icon" aria-hidden="true">💬</span> Pedir por WhatsApp
+        </a>
+        <a class="btn btn--dark btn--lg" href="tel:+54 11 4455-6677">
+          <span class="btn__icon" aria-hidden="true">📞</span> Llamar al +54 11 4455-6677
+        </a>
+        <a class="btn btn--dark btn--lg" data-wa="takeaway" href="https://wa.me/[WHATSAPP]?text=Hola!%20Quiero%20pedir%20para%20llevar%20(take%20away)%20en%20El%20Fog%C3%B3n%20de%20Don%20Nino.">
+          <span class="btn__icon" aria-hidden="true">🥡</span> Take away (para llevar)
+        </a>
+        <a class="btn btn--dark btn--lg" href="https://www.pedidosya.com.ar/">
+          <span class="btn__icon" aria-hidden="true">🛵</span> Delivery por PedidosYa
+        </a>
+      </div>
+
+      <div class="groups">
+        <h3>Grupos grandes y cumpleaños</h3>
+        <p>¿Sos de los que juntan a toda la familia? Contanos cuántos son y armamos la mesa. Reservá por teléfono o WhatsApp con unos días de anticipación.</p>
+        <a class="btn btn--fire" data-wa="grupos" href="https://wa.me/[WHATSAPP]?text=Hola!%20Quiero%20reservar%20para%20un%20grupo%20grande%20en%20El%20Fog%C3%B3n%20de%20Don%20Nino.">Reservar para un grupo</a>
+      </div>
+    </section>
+
+    <!-- ===================== 4. NUESTRA HISTORIA ===================== -->
+    <section id="historia" class="section section--historia">
+      <div class="historia__grid">
+        <div class="historia__text">
+          <p class="eyebrow">Nuestra historia</p>
+          <h2 class="section__title">40 años en el mismo barrio</h2>
+          <p>Don Nino prendió el primer fuego hace 40 años. Desde entonces no lo apagamos más. El abuelo puso las brasas, la mano y el nombre; el barrio puso lo demás.</p>
+          <p>Hoy siguen la posta <strong>Ricardo</strong>, el hijo, firme al lado de la parrilla como su viejo. Y <strong>Facu</strong>, el nieto —el de las computadoras—, que trajo la web, las fotos y las redes para que la gente joven también nos encuentre.</p>
+          <p>Fierro, madera y fuego. Sin más vueltas: así cocinamos y así recibimos, como en casa.</p>
+          <p class="historia__firma">— Ricardo y Facu</p>
+        </div>
+        <div class="historia__media">
+          <img class="historia__img historia__img--main" src="ambiente-3.jpg" alt="Asador junto a la parrilla a leña sirviendo la mesa, con el salón lleno" loading="lazy" />
+          <img class="historia__img" src="ambiente-1.jpg" alt="Salón de El Fogón de Don Nino con mesas de madera y fotos de la familia" loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 5. CÓMO LLEGAR ===================== -->
+    <section id="llegar" class="section section--llegar">
+      <header class="section__head">
+        <p class="eyebrow">Cómo llegar</p>
+        <h2 class="section__title">Te esperamos sobre la avenida</h2>
+        <p class="section__lead">Estamos sobre una avenida conocida del barrio. Paso fácil, con la puerta abierta y el fuego prendido.</p>
+      </header>
+
+      <div class="llegar__grid">
+        <div class="llegar__info">
+          <ul class="info-list">
+            <li>
+              <span class="info-list__label">Dirección</span>
+              <span class="info-list__value">[DIRECCION], [BARRIO]</span>
+            </li>
+            <li>
+              <span class="info-list__label">Horarios</span>
+              <span class="info-list__value">
+                Martes a domingo: <strong>mediodía</strong> ([HORARIO_MEDIODIA]) y <strong>noche</strong> ([HORARIO_NOCHE]).<br />
+                Lunes: <strong>cerrado</strong>.
+              </span>
+            </li>
+            <li>
+              <span class="info-list__label">Reservas</span>
+              <span class="info-list__value"><a href="tel:+54 11 4455-6677">+54 11 4455-6677</a> · <a data-wa="reservar" href="https://wa.me/[WHATSAPP]?text=Hola!%20Quiero%20reservar%20una%20mesa%20en%20El%20Fog%C3%B3n%20de%20Don%20Nino.">WhatsApp</a></span>
+            </li>
+          </ul>
+          <a class="btn btn--fire btn--lg" href="https://www.google.com/maps/dir/?api=1&destination=[DIRECCION]%2C%20[BARRIO]" target="_blank" rel="noopener">
+            <span class="btn__icon" aria-hidden="true">📍</span> Cómo llegar
+          </a>
+        </div>
+        <div class="llegar__map">
+          <iframe
+            title="Mapa de ubicación de El Fogón de Don Nino"
+            src="https://www.google.com/maps?q=[DIRECCION]%20[BARRIO]&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 6. INSTAGRAM ===================== -->
+    <section id="instagram" class="section section--ig">
+      <header class="section__head">
+        <p class="eyebrow">@[USUARIO_INSTAGRAM]</p>
+        <h2 class="section__title">Los platos del día, en Instagram</h2>
+        <p class="section__lead">Cada día subimos lo que sale de la parrilla. Seguinos y enterate antes que nadie.</p>
+      </header>
+      <div class="ig-grid">
+        <a class="ig-item" href="https://www.instagram.com/[USUARIO_INSTAGRAM]/" target="_blank" rel="noopener"><img src="portada.jpg" alt="Plato de parrilla del día" loading="lazy" /></a>
+        <a class="ig-item" href="https://www.instagram.com/[USUARIO_INSTAGRAM]/" target="_blank" rel="noopener"><img src="pastas-caseras.jpg" alt="Pastas caseras del día" loading="lazy" /></a>
+        <a class="ig-item" href="https://www.instagram.com/[USUARIO_INSTAGRAM]/" target="_blank" rel="noopener"><img src="ambiente-2.jpg" alt="El salón lleno un fin de semana" loading="lazy" /></a>
+        <a class="ig-item" href="https://www.instagram.com/[USUARIO_INSTAGRAM]/" target="_blank" rel="noopener"><img src="flan-casero.jpg" alt="El flan casero de la casa" loading="lazy" /></a>
+        <a class="ig-item" href="https://www.instagram.com/[USUARIO_INSTAGRAM]/" target="_blank" rel="noopener"><img src="milanesas.jpg" alt="Milanesa con papas fritas" loading="lazy" /></a>
+        <a class="ig-item" href="https://www.instagram.com/[USUARIO_INSTAGRAM]/" target="_blank" rel="noopener"><img src="ensaladas.jpg" alt="Ensalada fresca de la casa" loading="lazy" /></a>
+      </div>
+      <div class="ig-cta">
+        <a class="btn btn--ig btn--lg" href="https://www.instagram.com/[USUARIO_INSTAGRAM]/" target="_blank" rel="noopener">Seguinos en Instagram</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== 7. FOOTER ===================== -->
+  <footer class="footer">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <p class="footer__logo">El Fogón de Don Nino</p>
+        <p class="footer__claim">40 años haciendo fuego en el barrio.</p>
+      </div>
+      <div class="footer__col">
+        <h4>Contacto</h4>
+        <p><a href="tel:+54 11 4455-6677">+54 11 4455-6677</a></p>
+        <p><a data-wa="reservar" href="https://wa.me/[WHATSAPP]?text=Hola!%20Quiero%20reservar%20una%20mesa%20en%20El%20Fog%C3%B3n%20de%20Don%20Nino.">WhatsApp</a></p>
+        <p><a href="https://www.instagram.com/[USUARIO_INSTAGRAM]/" target="_blank" rel="noopener">@[USUARIO_INSTAGRAM]</a></p>
+      </div>
+      <div class="footer__col">
+        <h4>Dónde y cuándo</h4>
+        <p>[DIRECCION], [BARRIO]</p>
+        <p>Martes a domingo · mediodía y noche</p>
+        <p>Lunes cerrado</p>
+      </div>
+    </div>
+    <p class="footer__legal">© <span id="year"></span> El Fogón de Don Nino · Parrilla de barrio</p>
+  </footer>
+
+  <!-- Botón flotante de WhatsApp, en toda la página -->
+  <a class="wa-float" data-wa="reservar" href="https://wa.me/[WHATSAPP]?text=Hola!%20Quiero%20reservar%20en%20El%20Fog%C3%B3n%20de%20Don%20Nino%20para%20___%20personas%20el%20___." aria-label="Reservar por WhatsApp">
+    <svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path fill="currentColor" d="M16 3C9.4 3 4 8.4 4 15c0 2.1.6 4.1 1.6 5.9L4 29l8.3-1.6c1.7.9 3.7 1.4 5.7 1.4 6.6 0 12-5.4 12-12S22.6 3 16 3zm0 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-4.9 1 1-4.8-.3-.4A9.7 9.7 0 016.2 15c0-5.4 4.4-9.8 9.8-9.8 5.4 0 9.8 4.4 9.8 9.8s-4.4 9.8-9.8 9.8zm5.4-7.3c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.2-.7.2-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3z"/></svg>
+    <span>Reservá</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
